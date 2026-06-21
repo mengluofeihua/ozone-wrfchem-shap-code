@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the archived code release and the companion Zenodo data package."
+title: "Code for: An integrated diagnostic framework for resolving heterogeneous ozone formation mechanisms using lidar observations, WRF-Chem diagnostics, and explainable machine learning"
+type: software
+authors:
+  - family-names: Shi
+    given-names: Bowen
+  - family-names: Pei
+    given-names: Shunqiang
+  - family-names: Zhang
+    given-names: Tianshu
+  - family-names: Liang
+    given-names: Lin
+  - family-names: An
+    given-names: Pingping
+  - family-names: Ding
+    given-names: Xiaopeng
+  - family-names: Shen
+    given-names: Li
+  - family-names: Fu
+    given-names: Jing
+  - family-names: You
+    given-names: Bo
+  - family-names: Chen
+    given-names: Weiwei
+version: 1.0.0
+date-released: 2026-06-21
+license: MIT
+references:
+  - type: data
+    title: "Data package for: An integrated diagnostic framework for resolving heterogeneous ozone formation mechanisms using lidar observations, WRF-Chem diagnostics, and explainable machine learning"
+    doi: "10.5281/zenodo.20717816"
